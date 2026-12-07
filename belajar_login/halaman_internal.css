@@ -1,0 +1,311 @@
+/* ==========================================
+   DESAIN KHUSUS HALAMAN INTERNAL (TABEL)
+   ========================================== */
+.content { 
+    padding: 30px; 
+    flex: 1; 
+    min-width: 0;
+    overflow-y: auto; 
+    background: #f8fafc;
+}
+
+.page-heading {
+    margin-bottom: 20px;
+}
+
+.page-heading h1 {
+    margin-bottom: 6px;
+    color: #0f172a;
+    font-size: 24px;
+}
+
+.page-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.form-card-title {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.form-cancel {
+    display: block;
+    margin-top: 15px;
+    color: #64748b;
+    text-align: center;
+    text-decoration: none;
+}
+
+.form-cancel:hover {
+    color: #1e40af;
+}
+
+.table-muted {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.table-muted-italic {
+    font-style: italic;
+}
+
+.table-container { 
+    background: #fff; 
+    min-width: 0;
+    overflow-x: auto;
+    border-radius: 10px; 
+    padding: 25px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+    border: 1px solid #e2e8f0;
+}
+
+.table-container h2 {
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.table-container p {
+    color: #64748b; 
+    font-size: 14px; 
+    margin-bottom: 20px;
+}
+
+table { 
+    width: 100%; 
+    min-width: 640px;
+    border-collapse: collapse; 
+}
+
+th, td { 
+    padding: 14px 12px; 
+    text-align: left; 
+    border-bottom: 1px solid #e2e8f0; 
+    font-size: 14px;
+    color: #334155;
+}
+
+th { 
+    background: #f1f5f9; 
+    font-weight: 600; 
+    color: #475569; 
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Tombol Hapus */
+.btn-hapus { 
+    background: #ef4444; 
+    color: white; 
+    padding: 6px 12px; 
+    border-radius: 6px; 
+    text-decoration: none; 
+    font-size: 12px; 
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-hapus:hover { 
+    background: #dc2626; 
+}
+
+/* Badges / Label Status */
+.badge { 
+    padding: 4px 10px; 
+    border-radius: 20px; 
+    font-size: 11px; 
+    font-weight: 600; 
+}
+
+.badge-on { 
+    background: #dcfce7; 
+    color: #166534; 
+}
+
+.badge-off { 
+    background: #f1f5f9; 
+    color: #64748b; 
+}
+
+.role-badge { 
+    padding: 4px 10px; 
+    border-radius: 20px; 
+    font-size: 11px; 
+    font-weight: 600; 
+    background: #dbeafe; 
+    color: #1e40af; 
+}
+
+.google-badge { 
+    padding: 4px 10px; 
+    border-radius: 20px; 
+    font-size: 11px; 
+    font-weight: 600; 
+    background: #eff6ff; 
+    color: #1e40af; 
+}
+
+/* Desain Khusus Riwayat (Filter & Peta) */
+.filter-box { 
+    background: #fff; 
+    padding: 15px 20px; 
+    border-radius: 10px; 
+    margin-bottom: 20px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+    display: flex; 
+    gap: 15px; 
+    align-items: center;
+    border: 1px solid #e2e8f0;
+}
+
+.history-alert {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.history-alert-success {
+    border-color: #bbf7d0;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.history-alert-error {
+    border-color: #fecaca;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.filter-box label {
+    font-weight: 600;
+    color: #475569;
+    font-size: 14px;
+}
+
+input[type="date"] { 
+    padding: 9px 12px; 
+    border: 1px solid #cbd5e1; 
+    border-radius: 6px; 
+    outline: none;
+}
+
+.btn-filter { 
+    background: linear-gradient(135deg, #1e40af, #0f172a); 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-filter:hover {
+    background: #1d4ed8;
+}
+
+#map-history { 
+    position: relative;
+    z-index: 0;
+    width: 100%; 
+    height: 600px; 
+    border-radius: 10px; 
+    border: 1px solid #e2e8f0; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Tombol Aksi Tambahan */
+.btn-action {
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+.btn-edit {
+    background: linear-gradient(135deg, #1e40af, #0f172a);
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #2563eb;
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding: 20px 16px;
+    }
+
+    .table-container {
+        padding: 18px;
+    }
+
+    .filter-box {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .filter-box label {
+        flex: 1 1 100%;
+    }
+
+    .filter-box input[type="date"] {
+        flex: 1 1 180px;
+        min-width: 0;
+    }
+
+    #map-history {
+        height: 55vh;
+        min-height: 280px;
+        max-height: 520px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content {
+        padding: 14px 12px;
+    }
+
+    .page-heading h1 {
+        font-size: 21px;
+    }
+
+    .table-container {
+        padding: 14px;
+    }
+
+    .filter-box {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 14px;
+    }
+
+    .filter-box input[type="date"],
+    .filter-box .btn-filter {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+    }
+
+    #map-history {
+        height: 50vh;
+        min-height: 260px;
+        max-height: 440px;
+    }
+
+    .form-card,
+    .setting-card {
+        padding: 20px;
+    }
+}

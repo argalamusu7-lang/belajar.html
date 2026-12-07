@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">UNG Bus Tracker</title>
+  <defs>
+    <linearGradient id="background" x1="12" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e40af"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="38" y1="18" x2="88" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="shadow" x="20" y="12" width="88" height="108" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#020617" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="url(#background)"/>
+  <path d="M21 79c11-5 12-14 14-24m60 25c-5-3-7-8-8-14" fill="none" stroke="#93c5fd" stroke-dasharray="3 6" stroke-linecap="round" stroke-width="3" opacity=".7"/>
+  <path d="M64 15c-20 0-36 16-36 36 0 27 36 62 36 62s36-35 36-62c0-20-16-36-36-36Z" fill="url(#pin)" filter="url(#shadow)"/>
+  <rect x="42" y="31" width="44" height="54" rx="11" fill="#1e40af"/>
+  <rect x="48" y="38" width="32" height="21" rx="5" fill="#bfdbfe"/>
+  <path d="M51 54V45c0-1.1.9-2 2-2h22c1.1 0 2 .9 2 2v9H51Z" fill="#eff6ff"/>
+  <rect x="49" y="63" width="30" height="11" rx="3" fill="#fff"/>
+  <circle cx="53" cy="79" r="3" fill="#fbbf24"/>
+  <circle cx="75" cy="79" r="3" fill="#fbbf24"/>
+  <path d="M58 91h12" stroke="#1e40af" stroke-linecap="round" stroke-width="3"/>
+</svg>

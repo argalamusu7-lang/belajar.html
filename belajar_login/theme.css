@@ -1,0 +1,278 @@
+html.dark-mode {
+    color-scheme: dark;
+    --dark-page: #0b1220;
+    --dark-surface: #111c33;
+    --dark-raised: #172554;
+    --dark-text: #e2e8f0;
+    --dark-muted: #a7b3c9;
+    --dark-border: #2d3e5c;
+    --dark-input: #0b1220;
+}
+
+html.dark-mode body,
+html.dark-mode .content,
+html.dark-mode .settings-page {
+    background: var(--dark-page);
+    color: var(--dark-text);
+}
+
+html.dark-mode .navbar,
+html.dark-mode .site-nav,
+html.dark-mode header:not(.hero),
+html.dark-mode .dashboard-menu,
+html.dark-mode .auth-container,
+html.dark-mode .welcome-box,
+html.dark-mode .features,
+html.dark-mode .feature-card,
+html.dark-mode .sidebar,
+html.dark-mode .table-container,
+html.dark-mode .filter-box,
+html.dark-mode .form-card,
+html.dark-mode .setting-card,
+html.dark-mode .settings-card,
+html.dark-mode .stat,
+html.dark-mode .bus-card,
+html.dark-mode .btn-google,
+html.dark-mode .theme-option {
+    border-color: var(--dark-border);
+    background: var(--dark-surface);
+    color: var(--dark-text);
+}
+
+html.dark-mode .hero {
+    background: linear-gradient(135deg, #0b1220, #172554);
+}
+
+html.dark-mode .hero-content h1,
+html.dark-mode .features h2,
+html.dark-mode .feature-card h3,
+html.dark-mode .welcome-box h1,
+html.dark-mode .page-heading h1,
+html.dark-mode .table-container h2,
+html.dark-mode .settings-heading h1,
+html.dark-mode .settings-card-heading h2,
+html.dark-mode .theme-option h3,
+html.dark-mode .auth-header h2 {
+    color: var(--dark-text);
+}
+
+html.dark-mode .hero-content h1 span,
+html.dark-mode .logo-text span,
+html.dark-mode .site-brand strong,
+html.dark-mode .dashboard-brand strong,
+html.dark-mode .welcome-box h1 span,
+html.dark-mode .auth-header h2,
+html.dark-mode .settings-eyebrow {
+    color: #93c5fd;
+}
+
+html.dark-mode .hero-content p,
+html.dark-mode .subtitle,
+html.dark-mode .feature-card p,
+html.dark-mode .site-brand,
+html.dark-mode .logo-text,
+html.dark-mode .welcome-box p,
+html.dark-mode .page-heading p,
+html.dark-mode .table-container p,
+html.dark-mode .dashboard-user,
+html.dark-mode .last-update,
+html.dark-mode .menu-title,
+html.dark-mode .settings-heading > p:last-child,
+html.dark-mode .settings-card-heading p,
+html.dark-mode .theme-option p,
+html.dark-mode .theme-status,
+html.dark-mode .settings-field small,
+html.dark-mode .auth-header p,
+html.dark-mode .auth-footer,
+html.dark-mode .google-divider p {
+    color: var(--dark-muted);
+}
+
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3,
+html.dark-mode label,
+html.dark-mode .dashboard-brand,
+html.dark-mode .menu-item,
+html.dark-mode .settings-field label {
+    color: var(--dark-text);
+}
+
+html.dark-mode .table-muted,
+html.dark-mode .form-cancel {
+    color: #cbd5e1;
+}
+
+html.dark-mode .form-cancel:hover {
+    color: #93c5fd;
+}
+
+html.dark-mode .menu-item:hover {
+    background: #1e293b;
+    color: #bfdbfe;
+}
+
+html.dark-mode .nav-links a:not(.logout-btn):hover,
+html.dark-mode .nav-links a[aria-current="page"] {
+    background: #1e293b;
+    color: #bfdbfe;
+}
+
+html.dark-mode .btn-login:hover,
+html.dark-mode .btn-google:hover {
+    border-color: #475569;
+    background: #1e293b;
+    color: var(--dark-text);
+}
+
+html.dark-mode .menu-item[aria-current="page"] {
+    background: linear-gradient(135deg, #1e40af, #0f172a);
+    color: #fff;
+}
+
+html.dark-mode .menu-item[aria-current="page"] .menu-icon {
+    color: #fff;
+}
+
+html.dark-mode .menu-item.menu-logout,
+html.dark-mode .menu-item.menu-logout .menu-icon {
+    color: #fca5a5;
+}
+
+html.dark-mode .menu-toggle,
+html.dark-mode .btn-ghost {
+    border-color: #475569;
+    background: #172554;
+    color: #bfdbfe;
+}
+
+html.dark-mode .menu-toggle span,
+html.dark-mode .btn-ghost:hover {
+    color: #bfdbfe;
+}
+
+html.dark-mode input,
+html.dark-mode select,
+html.dark-mode textarea {
+    border-color: #475569;
+    background: var(--dark-input);
+    color: var(--dark-text);
+}
+
+html.dark-mode input::placeholder,
+html.dark-mode textarea::placeholder {
+    color: #94a3b8;
+}
+
+html.dark-mode .google-divider p {
+    background: var(--dark-surface);
+}
+
+html.dark-mode .google-divider::before,
+html.dark-mode th,
+html.dark-mode td {
+    border-color: var(--dark-border);
+}
+
+html.dark-mode th {
+    background: var(--dark-raised);
+    color: #cbd5e1;
+}
+
+html.dark-mode td {
+    color: var(--dark-text);
+}
+
+html.dark-mode tr:hover,
+html.dark-mode .bus-card:hover,
+html.dark-mode .bus-card.active {
+    background: #172554;
+}
+
+html.dark-mode .badge-off,
+html.dark-mode .google-badge,
+html.dark-mode .role-badge,
+html.dark-mode .menu-badge,
+html.dark-mode .welcome-badge,
+html.dark-mode .hero .badge {
+    border-color: #334e7e;
+    background: #172554;
+    color: #bfdbfe;
+}
+
+html.dark-mode .badge-on,
+html.dark-mode .alert-success,
+html.dark-mode .settings-alert-success,
+html.dark-mode .history-alert-success {
+    border-color: #166534;
+    background: #14532d;
+    color: #dcfce7;
+}
+
+html.dark-mode .alert-danger,
+html.dark-mode .settings-alert-error,
+html.dark-mode .history-alert-error {
+    border-color: #991b1b;
+    background: #7f1d1d;
+    color: #fee2e2;
+}
+
+html.dark-mode .settings-icon {
+    border-color: #1e40af;
+    background: var(--dark-raised);
+    color: #bfdbfe;
+}
+
+html.dark-mode .theme-status-dot {
+    background: #60a5fa;
+    box-shadow: 0 0 0 3px #1e3a8a;
+}
+
+html.dark-mode .site-footer,
+html.dark-mode footer {
+    border-color: var(--dark-border);
+    background: #080e19;
+    color: #94a3b8;
+}
+
+html.dark-mode .settings-submit,
+html.dark-mode .theme-toggle,
+html.dark-mode .btn-primary,
+html.dark-mode .btn-submit,
+html.dark-mode .btn-hero,
+html.dark-mode .btn-register,
+html.dark-mode .dashboard-link,
+html.dark-mode .dashboard-logout,
+html.dark-mode .btn-filter,
+html.dark-mode .btn-edit {
+    color: #fff;
+}
+
+html.dark-mode #map,
+html.dark-mode #map-history,
+html.dark-mode .mockup-map {
+    border-color: var(--dark-border);
+}
+
+html.dark-mode .leaflet-tile {
+    filter: brightness(0.68) invert(1) hue-rotate(180deg) saturate(0.7);
+}
+
+html.dark-mode .leaflet-bar a,
+html.dark-mode .leaflet-control-attribution {
+    border-color: var(--dark-border);
+    background: var(--dark-surface);
+    color: var(--dark-text);
+}
+
+html.dark-mode .leaflet-control-attribution a {
+    color: #93c5fd;
+}
+
+@media (max-width: 600px) {
+    html.dark-mode .site-nav,
+    html.dark-mode .navbar,
+    html.dark-mode header:not(.hero) {
+        box-shadow: 0 2px 14px rgba(0, 0, 0, 0.3);
+    }
+}
