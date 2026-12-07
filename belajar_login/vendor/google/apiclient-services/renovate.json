@@ -1,7 +1,0 @@
-{
-  "extends": [
-    "config:best-practices"
-  ],
-  "rangeStrategy": "replace",
-  "rebaseWhen": "behind-base-branch"
-}

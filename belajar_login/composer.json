@@ -1,6 +1,0 @@
-{
-    "require": {
-        "google/apiclient": "2.19.0",
-        "phpmailer/phpmailer": "^7.4"
-    }
-}
